@@ -71,8 +71,8 @@ cp version.txt "$STAGE/version.txt"
 cat > "$STAGE/README.md" <<'MD'
 # Anisu — nightly APK
 
-[![Download the release APK](https://img.shields.io/badge/Download-Ansu--nightly.apk-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://raw.githubusercontent.com/__REPO__/apk-nightly/Ansu-nightly.apk)
-[![Download the debug APK](https://img.shields.io/badge/Download-Ansu--nightly--debug.apk-FF6D00?style=for-the-badge&logo=android&logoColor=white)](https://raw.githubusercontent.com/__REPO__/apk-nightly/Ansu-nightly-debug.apk)
+[![Download the release APK](https://img.shields.io/badge/Download-Ansu--nightly.apk-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://raw.githubusercontent.com/Ansu216/Anisu/apk-nightly/Ansu-nightly.apk)
+[![Download the debug APK](https://img.shields.io/badge/Download-Ansu--nightly--debug.apk-FF6D00?style=for-the-badge&logo=android&logoColor=white)](https://raw.githubusercontent.com/Ansu216/Anisu/apk-nightly/Ansu-nightly-debug.apk)
 
 This branch is **generated automatically** by the
 [`Anisu Nightly APK`](../actions/workflows/apk-nightly.yml) workflow.
@@ -104,8 +104,5 @@ you to allow installing unknown apps for your browser/file manager.
 Both APKs are signed with the same key, so each nightly installs as a
 normal upgrade over the previous one (no uninstall needed).
 MD
-
-# The README above is written with a placeholder so the links follow whichever repo runs this.
-sed -i "s#__REPO__#${GITHUB_REPOSITORY:-Ansu216/cinesu}#g" "$STAGE/README.md"
 
 ls -la "$STAGE"

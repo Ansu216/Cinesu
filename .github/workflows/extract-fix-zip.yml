@@ -246,4 +246,3 @@ jobs:
             echo
             echo "Push the archive again with a matching title, or dispatch **Extract fix.zip** from the Actions tab: a manual run always starts and applies every archive on \`main\`."
           } >> "$GITHUB_STEP_SUMMARY"
-          

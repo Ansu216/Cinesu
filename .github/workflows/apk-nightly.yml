@@ -1,4 +1,4 @@
-name: Cinesu Nightly APK
+name: Anisu Nightly APK
 
 # Builds signed APKs and force-publishes them to the `apk-nightly` branch (the
 # branch contents are fully replaced on every run). Can also be started by hand
@@ -372,4 +372,3 @@ jobs:
           STAGE: ${{ steps.stage.outputs.dir }}
           ISO: ${{ needs.plan.outputs.iso }}
         run: bash .github/scripts/push-nightly.sh "$STAGE"
-        
