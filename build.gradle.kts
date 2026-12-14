@@ -1,9 +1,11 @@
-// Top-level build file. Plugin versions come from gradle/libs.versions.toml and are applied
-// per module, so they are declared here with `apply false`.
+// Top-level build file. Plugin versions are declared here (via aliases in
+// gradle/libs.versions.toml) and applied with `apply false` so each module
+// opts in individually.
 plugins {
     alias(libs.plugins.android.application) apply false
     alias(libs.plugins.kotlin.android) apply false
     alias(libs.plugins.kotlin.compose) apply false
+    alias(libs.plugins.kotlin.serialization) apply false
 }
 
 tasks.register("clean", Delete::class) {
